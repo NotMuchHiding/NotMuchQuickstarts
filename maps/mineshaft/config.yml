@@ -1,0 +1,18 @@
+name: <gray><i>Mineshaft</i></gray>
+credits: Made by <green>Creepalotl
+runner-spawn:
+  x: 47.5
+  y: 73.0
+  z: 27.5
+  pitch: 0.0
+  yaw: 0.0
+seeker-spawn:
+  x: 65.0
+  y: 73.0
+  z: 33.0
+  pitch: 0.0
+  yaw: -180.0
+time:
+  initial: 5400
+  per-runner: 200
+  per-hunter: -1200

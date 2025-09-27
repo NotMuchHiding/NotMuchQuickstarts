@@ -1,0 +1,18 @@
+name: <blue>Floating</blue> Islands
+credits: Made by Clof
+runner-spawn:
+  x: -34.5
+  y: 41.0
+  z: 14.5
+  pitch: 0.0
+  yaw: -15.955322
+seeker-spawn:
+  x: -30.5
+  y: 56.0
+  z: 60.5
+  pitch: 0.0
+  yaw: -180.0
+time:
+  initial: 3000
+  per-runner: 200
+  per-hunter: -1200

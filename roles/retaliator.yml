@@ -1,0 +1,6 @@
+name: retaliator
+inventory: '{Inventory:[{Slot:0b,components:{"minecraft:custom_name":{color:"gray",italic:0b,text:"Rusted Dirk"},"minecraft:lore":["",{color:"gray",italic:0b,text:"It yearns to be covered"},{color:"gray",italic:0b,text:"in blood and marrow."}]},count:1,id:"minecraft:wooden_sword"}], equipment:{chest:{components:{"minecraft:attribute_modifiers":[{amount:1.0d,id:"minecraft:1756767600559",operation:"add_value",slot:"chest",type:"minecraft:armor"}],"minecraft:custom_name":{color:"red",italic:0b,text:"Tainted Tunic"},"minecraft:lore":["",{color:"gray",italic:0b,text:"No more mercy."}],"minecraft:tooltip_display":{hidden_components:["minecraft:dyed_color","minecraft:trim","minecraft:unbreakable"]},"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:bolt"},"minecraft:unbreakable":{}},count:1,id:"minecraft:leather_chestplate"}}}'
+type: runner
+max-players: 1
+abilities:
+- conceal

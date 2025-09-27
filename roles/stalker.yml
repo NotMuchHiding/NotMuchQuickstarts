@@ -1,0 +1,7 @@
+name: stalker
+inventory: '{Inventory:[{Slot:0b,count:1,id:"minecraft:wooden_sword"},{Slot:1b,count:1,id:"minecraft:stone_axe"},{Slot:2b,components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},count:1,id:"minecraft:splash_potion"},{Slot:3b,components:{"minecraft:potion_contents":{potion:"minecraft:healing"}},count:1,id:"minecraft:splash_potion"},{Slot:7b,count:1,id:"minecraft:crossbow"},{Slot:8b,count:2,id:"minecraft:spectral_arrow"}], equipment:{chest:{count:1,id:"minecraft:leather_chestplate"},feet:{components:{"minecraft:attribute_modifiers":[{amount:0.1d,id:"minecraft:1757127418662",operation:"add_multiplied_base",slot:"feet",type:"minecraft:movement_speed"},{amount:1.0d,id:"minecraft:1757127418663",operation:"add_value",slot:"feet",type:"minecraft:armor"}],"minecraft:custom_name":{color:"gold",italic:0b,text:"Stalker''s Boots"},"minecraft:lore":["",{color:"gray",italic:0b,text:"Where are you..?"}]},count:1,id:"minecraft:golden_boots"},legs:{components:{"minecraft:enchantments":{"minecraft:swift_sneak":3}},count:1,id:"minecraft:netherite_leggings"}}}'
+type: hunter
+max-players: -1
+abilities:
+- displacement
+- stalk

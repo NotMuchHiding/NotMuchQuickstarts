@@ -1,0 +1,18 @@
+name: <i>Poolrooms</i>
+credits: Made by <gold>hypo0</gold>
+runner-spawn:
+  x: -86.5
+  y: 79.0
+  z: 29.5
+  pitch: 0.0
+  yaw: -90.0
+seeker-spawn:
+  x: -21.5
+  y: 87.0
+  z: 42.5
+  pitch: 2.5886164
+  yaw: -179.40634
+time:
+  initial: 4200
+  per-runner: 200
+  per-hunter: -1200

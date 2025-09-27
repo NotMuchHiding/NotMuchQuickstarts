@@ -1,0 +1,18 @@
+name: <gold>Bon<yellow>fire</yellow></gold>
+credits: Made by <light_purple>boopyshloop</light_purple>
+runner-spawn:
+  x: -8.5
+  y: 44.0
+  z: -21.5
+  pitch: 0.0
+  yaw: 0.0
+seeker-spawn:
+  x: 0.5
+  y: 101.0
+  z: 0.5
+  pitch: 37.62808
+  yaw: 89.406494
+time:
+  initial: 4800
+  per-runner: 200
+  per-hunter: -1200

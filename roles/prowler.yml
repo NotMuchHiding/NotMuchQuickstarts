@@ -1,0 +1,6 @@
+name: prowler
+inventory: '{Inventory:[{Slot:0b,count:1,id:"minecraft:stone_sword"},{Slot:1b,count:1,id:"minecraft:crossbow"},{Slot:2b,count:1,id:"minecraft:crossbow"},{Slot:3b,count:1,id:"minecraft:crossbow"},{Slot:4b,components:{"minecraft:potion_contents":{potion:"minecraft:swiftness"}},count:1,id:"minecraft:lingering_potion"},{Slot:8b,count:3,id:"minecraft:arrow"}], equipment:{chest:{count:1,id:"minecraft:leather_chestplate"},feet:{count:1,id:"minecraft:leather_boots"},head:{count:1,id:"minecraft:netherite_helmet"},legs:{count:1,id:"minecraft:netherite_leggings"}}}'
+type: hunter
+max-players: -1
+abilities:
+- trap

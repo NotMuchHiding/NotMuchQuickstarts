@@ -1,0 +1,6 @@
+name: evader
+inventory: '{Inventory:[{Slot:0b,components:{"minecraft:potion_contents":{potion:"minecraft:strong_healing"}},count:1,id:"minecraft:splash_potion"}],equipment:{legs:{components:{"minecraft:attribute_modifiers":[{amount:5.0d,id:"minecraft:1756683214404",operation:"add_value",slot:"legs",type:"minecraft:armor"}],"minecraft:custom_name":{color:"aqua",italic:0b,text:"Evader''s Trousers"},"minecraft:dyed_color":3847130,"minecraft:lore":["",{color:"gray",italic:0b,text:"Catch me if you can!"}],"minecraft:rarity":"rare","minecraft:tooltip_display":{hidden_components:["minecraft:dyed_color","minecraft:trim","minecraft:unbreakable"]},"minecraft:trim":{material:"minecraft:diamond",pattern:"minecraft:coast"},"minecraft:unbreakable":{}},count:1,id:"minecraft:leather_leggings"}}}'
+type: runner
+max-players: -1
+abilities:
+- adrenaline

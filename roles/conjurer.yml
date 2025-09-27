@@ -1,0 +1,8 @@
+name: conjurer
+inventory: '{Inventory:[{Slot:0b,components:{"minecraft:custom_name":{color:"blue",italic:0b,text:"Average Brew"},"minecraft:potion_contents":{custom_color:3949738,custom_effects:[{duration:250,id:"minecraft:resistance",show_icon:1b}]}},count:1,id:"minecraft:potion"}],equipment:{chest:{components:{"minecraft:attribute_modifiers":[{amount:2.0d,id:"minecraft:1757473505391",operation:"add_value",slot:"chest",type:"minecraft:armor"}],"minecraft:custom_name":{color:"light_purple",italic:0b,text:"Conjurer''s Chestplate"},"minecraft:dyed_color":1835197,"minecraft:lore":["",{color:"gray",italic:0b,text:"It''s just the luck"},{color:"gray",italic:0b,text:"of the draw."}],"minecraft:tooltip_display":{hidden_components:["minecraft:dyed_color","minecraft:trim"]},"minecraft:trim":{material:"minecraft:amethyst",pattern:"minecraft:coast"}},count:1,id:"minecraft:leather_chestplate"},legs:{components:{"minecraft:attribute_modifiers":[{amount:1.0d,id:"minecraft:1757473643323",operation:"add_value",slot:"legs",type:"minecraft:armor"}],"minecraft:custom_name":{color:"light_purple",italic:0b,text:"Conjurer''s Leggings"},"minecraft:dyed_color":1835197,"minecraft:lore":["",{color:"gray",italic:0b,text:"Roll the bones."}],"minecraft:tooltip_display":{hidden_components:["minecraft:dyed_color","minecraft:trim"]},"minecraft:trim":{material:"minecraft:amethyst",pattern:"minecraft:coast"}},count:1,id:"minecraft:leather_leggings"}}}'
+type: runner
+max-players: 1
+abilities:
+- roll
+- brewer
+description: 'you get potion and it is very good Yes :)'

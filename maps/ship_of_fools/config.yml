@@ -1,0 +1,18 @@
+name: <blue>Ship</blue> of <yellow>Fools</yellow>
+credits: Made by Clof
+runner-spawn:
+  x: 20.5
+  y: 118.0
+  z: 12.5
+  pitch: 9.405398
+  yaw: 0.0
+seeker-spawn:
+  x: 20.5
+  y: 129.0
+  z: 12.5
+  pitch: 90.0
+  yaw: 0.0
+time:
+  initial: 8400
+  per-runner: 200
+  per-hunter: -1200
